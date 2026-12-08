@@ -14,7 +14,7 @@ Aspiring front-end developer interested in responsive web design and practical, 
 
 ## About
 
-- B.Tech graduate in **Computer Science and Engineering** from **KL University** — **9.1 CGPA**
+- B.Tech graduate in **Computer Science and Engineering** from **KL University** — **9.38 CGPA**
 - Building responsive web interfaces with HTML, CSS, and JavaScript
 - Comfortable with Python, browser APIs, DOM manipulation, and LocalStorage
 - Seeking an entry-level front-end developer opportunity
@@ -47,7 +47,7 @@ Aspiring front-end developer interested in responsive web design and practical, 
 ## Education
 
 **B.Tech — Computer Science and Engineering**  
-KL University · **9.1 CGPA**
+KL University · **9.38 CGPA**
 
 ## Let’s Connect
 
