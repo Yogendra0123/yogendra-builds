@@ -2,7 +2,7 @@
 
 # Jonnala Yogendra Naga Satya Dutt
 
-### Front-End Developer · Computer Science & Engineering
+### Aspiring Front-End Developer · Computer Science & Engineering
 
 Building responsive, user-friendly web experiences with thoughtful details.
 
@@ -17,9 +17,9 @@ Building responsive, user-friendly web experiences with thoughtful details.
 
 ---
 
-## About me
+## About
 
-I’m an aspiring front-end developer who enjoys turning ideas into clear, accessible interfaces. I work with HTML, CSS, JavaScript, and Python, and I’m looking for an entry-level opportunity where I can contribute to useful products while continuing to grow as a developer.
+Aspiring front-end developer focused on building responsive, accessible interfaces and growing into a strong product engineer. Interested in turning practical ideas into useful web experiences.
 
 - 🎓 **B.Tech in Computer Science and Engineering** — KL University, **9.1 CGPA**
 - 🧭 Interested in responsive web design, accessible UI, and front-end development
@@ -58,7 +58,7 @@ I’m an aspiring front-end developer who enjoys turning ideas into clear, acces
   </tr>
 </table>
 
-> Replace `YOUR_GITHUB_USERNAME` in the two project links with your GitHub username, update the repository names if needed, and replace `YOUR_PORTFOLIO_URL` with your live portfolio address.
+> Replace `YOUR_GITHUB_USERNAME` in the two project links with your GitHub username, update repository names if needed, and replace `YOUR_PORTFOLIO_URL` with the live portfolio address before publishing. Confirm each destination opens the intended page.
 
 ## Education
 
